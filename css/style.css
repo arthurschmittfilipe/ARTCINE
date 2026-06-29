@@ -1,0 +1,227 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+header{
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* ========================= */
+/* MENU */
+/* ========================= */
+
+nav{
+    margin-top: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #e50914;
+}
+
+/* ========================= */
+/* CONTEÚDO */
+/* ========================= */
+
+main{
+    width: 90%;
+    margin: 40px auto;
+}
+
+section{
+    margin-bottom: 50px;
+}
+
+h2{
+    text-align: center;
+    text-transform: uppercase;
+    color: #0f172a;
+    margin-bottom: 30px;
+}
+
+/* ========================= */
+/* CARDS */
+/* ========================= */
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 250px;
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    border-color: #e50914;
+}
+
+.card img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3{
+    margin: 15px 0;
+    color: #0f172a;
+}
+
+.card p{
+    line-height: 1.5;
+}
+
+/* ========================= */
+/* TABELA */
+/* ========================= */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th{
+    background-color: #e50914;
+    color: white;
+    padding: 15px;
+}
+
+td{
+    padding: 15px;
+}
+
+th,
+td{
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+tr:hover{
+    background-color: #f1f1f1;
+}
+
+/* ========================= */
+/* FORMULÁRIO */
+/* ========================= */
+
+form{
+    width: 700px;
+    max-width: 100%;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+}
+
+label{
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input:focus,
+textarea:focus{
+    outline: 3px solid #e50914;
+}
+
+button{
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #b20710;
+}
+
+/* ========================= */
+/* RODAPÉ */
+/* ========================= */
+
+footer{
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p{
+    margin: 8px 0;
+}
+
+/* ========================= */
+/* ID (Requisito do trabalho) */
+/* ========================= */
+
+#destaque{
+    text-decoration: underline;
+}
